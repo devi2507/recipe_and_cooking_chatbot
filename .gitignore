@@ -1,0 +1,4 @@
+# .env  — never commit this file to version control
+.env
+__pycache__/
+*.pyc

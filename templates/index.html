@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chef AI — Recipe & Cooking Assistant</title>
+  <meta name="description" content="Your AI-powered cooking companion. Ask questions about recipes, substitutions, techniques, and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <!-- ── Ambient Background ── -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <!-- ── App Shell ── -->
+  <div class="app-shell">
+
+    <!-- ── Sidebar ── -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <span class="logo-icon">🍳</span>
+          <div>
+            <h1 class="logo-title">Chef AI</h1>
+            <p class="logo-sub">Cooking Assistant</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Suggestions -->
+      <div class="suggestions-section">
+        <h3 class="section-title">💡 Try asking...</h3>
+        <div class="suggestion-list" id="suggestionList">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Knowledge Base Stats -->
+      <div class="kb-stats" id="kbStats">
+        <div class="kb-stat-item">
+          <span class="kb-stat-icon">📖</span>
+          <div>
+            <span class="kb-stat-num" id="kbDocCount">—</span>
+            <span class="kb-stat-label">Knowledge entries</span>
+          </div>
+        </div>
+        <div class="kb-stat-item" id="apiStatusCard" style="display:none;">
+          <span class="kb-stat-icon" id="apiStatusIcon">🔴</span>
+          <div>
+            <span class="kb-stat-num" id="apiStatusText" style="font-size:0.78rem;">Checking...</span>
+            <span class="kb-stat-label">API status</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ── Main Chat Area ── -->
+    <main class="main-area">
+
+      <!-- Top Bar -->
+      <header class="topbar">
+        <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">☰</button>
+        <div class="topbar-center">
+          <span class="topbar-title">🍽️ Recipe & Cooking Assistant</span>
+        </div>
+        <button class="clear-btn" id="clearBtn" title="Clear conversation">🗑 Clear</button>
+      </header>
+
+      <!-- Chat Container -->
+      <div class="chat-container" id="chatContainer">
+
+        <!-- Welcome Screen -->
+        <div class="welcome-screen" id="welcomeScreen">
+          <div class="welcome-emoji">👨‍🍳</div>
+          <h2 class="welcome-title">Hello, I'm Chef AI!</h2>
+          <p class="welcome-sub">
+            Your personal cooking companion. Ask me anything about recipes,
+            techniques, substitutions, dietary options, and more.
+          </p>
+          <div class="welcome-chips">
+            <div class="welcome-chip" data-query="How do I make creamy carbonara?">🍝 Carbonara recipe</div>
+            <div class="welcome-chip" data-query="What can I substitute for eggs in baking?">🥚 Egg substitutes</div>
+            <div class="welcome-chip" data-query="Give me a quick vegan dinner idea">🥗 Vegan dinner</div>
+            <div class="welcome-chip" data-query="How do I roast chicken perfectly?">🍗 Roast chicken</div>
+          </div>
+        </div>
+
+        <!-- Messages -->
+        <div class="messages-list" id="messagesList"></div>
+
+      </div>
+
+      <!-- Input Area -->
+      <div class="input-area">
+        <div class="input-wrap">
+          <textarea
+            id="messageInput"
+            class="message-input"
+            placeholder="Ask about recipes, techniques, substitutions…"
+            rows="1"
+            maxlength="1000"
+          ></textarea>
+          <button class="send-btn" id="sendBtn" aria-label="Send message">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+              <path d="M3.478 2.405a.75.75 0 00-.926.94l2.432 7.905H13.5a.75.75 0 010 1.5H4.984l-2.432 7.905a.75.75 0 00.926.94 60.519 60.519 0 0018.445-8.986.75.75 0 000-1.218A60.517 60.517 0 003.478 2.405z" />
+            </svg>
+          </button>
+        </div>
+        <p class="input-hint">Press <kbd>Enter</kbd> to send · <kbd>Shift+Enter</kbd> for newline</p>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

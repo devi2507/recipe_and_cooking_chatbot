@@ -1,0 +1,106 @@
+[
+  {
+    "id": "tech_001",
+    "title": "The Maillard Reaction",
+    "category": "technique",
+    "tags": ["browning", "searing", "caramelization", "flavor", "cooking science"],
+    "content": "The Maillard reaction is a chemical reaction between amino acids and reducing sugars that gives browned food its distinctive flavor. It occurs above 140°C (285°F). This is why searing meat creates a flavorful crust, why bread crusts are delicious, and why roasted vegetables taste better than steamed ones. To maximize browning: pat food dry, use high heat, don't overcrowd the pan, and use a pan that conducts heat well (cast iron or stainless steel).",
+    "tips": ["Pat meat dry before searing for better browning", "Don't overcrowd the pan or food will steam instead of brown", "Let the pan get hot before adding food"]
+  },
+  {
+    "id": "tech_002",
+    "title": "How to Properly Season with Salt",
+    "category": "technique",
+    "tags": ["salt", "seasoning", "cooking technique", "flavor"],
+    "content": "Salt is the most important ingredient in cooking. Season in layers throughout cooking, not just at the end. Use kosher salt or sea salt for cooking (table salt is too fine and can over-salt). For pasta, the water should taste like the sea. Salt draws out moisture (osmosis) which can tenderize meat and vegetables. For steak, season generously 45 minutes before or right before cooking — not in between, as that draws out moisture without time to reabsorb. Different salts: kosher salt (large flakes, less dense), sea salt (mineral flavor), table salt (fine, strongest), fleur de sel (finishing salt).",
+    "tips": ["Season pasta water generously", "Salt meat well in advance or right before cooking", "Taste and adjust seasoning at every step"]
+  },
+  {
+    "id": "tech_003",
+    "title": "Al Dente Pasta Cooking",
+    "category": "technique",
+    "tags": ["pasta", "al dente", "cooking time", "italian"],
+    "content": "Al dente means 'to the tooth' in Italian — pasta should have a slight bite to it, not mushy. To cook pasta al dente: use plenty of salted water (1 liter per 100g pasta), start checking 2 minutes before package time, bite through — there should be a tiny white dot in the center. Always reserve pasta water before draining — it contains starch that helps sauces bind. Finish cooking pasta in the sauce for 1-2 minutes so it absorbs flavor.",
+    "tips": ["Cook pasta 2 minutes less than package says, then finish in sauce", "Save pasta water — it's liquid gold for sauces", "Never rinse pasta after draining (removes starch)"]
+  },
+  {
+    "id": "tech_004",
+    "title": "Knife Skills: Chopping and Dicing",
+    "category": "technique",
+    "tags": ["knife", "chopping", "dicing", "mincing", "kitchen skills"],
+    "content": "Proper knife technique is fundamental. Hold the knife with a 'pinch grip' — thumb and index finger pinch the blade, not the handle. Use the 'claw' grip with your other hand — fingers curled, knuckles guiding the blade. Different cuts: mince (very fine), brunoise (tiny dice 3mm), small dice (6mm), medium dice (12mm), large dice (20mm), julienne (thin strips), chiffonade (thin ribbons, for herbs). Keep knives sharp — a sharp knife is safer than a dull one.",
+    "tips": ["A sharp knife requires less force and is safer", "Use the knuckle as a guide for uniform cuts", "Rock the knife, don't chop straight down"]
+  },
+  {
+    "id": "tech_005",
+    "title": "Making Perfect Rice",
+    "category": "technique",
+    "tags": ["rice", "cooking", "side dish", "grains"],
+    "content": "Perfect rice ratio: 1 cup white rice to 1.5-2 cups water (varies by type). Rinse rice until water runs clear to remove excess starch. For stovetop: bring water to boil, add rice, reduce to lowest heat, cover tightly, cook 18 minutes, let rest 5 minutes off heat. NEVER lift the lid during cooking. For fluffy rice, use a fork to fluff, not a spoon. Brown rice: 1:2.5 ratio, cook 45 minutes. Jasmine rice: 1:1.5. Basmati: rinse, soak 30 min, 1:1.75. Rice cookers make this foolproof.",
+    "tips": ["Rinse rice until water runs clear", "Never open the lid during cooking", "Let rice steam off heat for 5 minutes before serving"]
+  },
+  {
+    "id": "tech_006",
+    "title": "Roasting Temperatures Guide",
+    "category": "technique",
+    "tags": ["roasting", "oven", "temperature", "meat", "vegetables"],
+    "content": "Roasting temperatures: Vegetables: 200-220°C (400-425°F) for caramelization. Chicken whole: 200°C (400°F), 20 min per 500g + 20 min. Chicken thighs: 200°C for 35-40 min. Beef roast: 160°C (325°F) low and slow. Pork: 190°C (375°F). Fish: 200°C for 10-12 min per 2.5cm thickness. Always preheat oven. Use a meat thermometer: chicken 74°C (165°F), beef medium 63°C (145°F), pork 63°C (145°F). Rest meat 10-15 minutes before cutting.",
+    "tips": ["Always preheat the oven", "Use a meat thermometer for accuracy", "Rest meat before cutting to retain juices"]
+  },
+  {
+    "id": "tech_007",
+    "title": "How to Make a Roux (Sauce Base)",
+    "category": "technique",
+    "tags": ["roux", "sauce", "béchamel", "gravy", "thickening"],
+    "content": "A roux is equal parts fat and flour cooked together, used to thicken sauces. White roux (2 min cooking): used for béchamel and cream sauces. Blonde roux (4-5 min): used for velouté. Brown/dark roux (10-20 min): used for gumbo and gravies. For béchamel: 2 tbsp butter + 2 tbsp flour, cook 2 min, gradually whisk in 500ml warm milk, season with nutmeg, salt, pepper. The longer you cook a roux, the less thickening power it has but the more flavor develops. Always add warm liquid to avoid lumps.",
+    "tips": ["Add warm (not cold) liquid to prevent lumps", "Whisk constantly when adding liquid", "A longer-cooked roux has more flavor but less thickening power"]
+  },
+  {
+    "id": "tech_008",
+    "title": "Caramelizing Onions",
+    "category": "technique",
+    "tags": ["onions", "caramelization", "slow cooking", "flavor building"],
+    "content": "True caramelized onions take 45-60 minutes, not 5-10 as many recipes claim. Start with 2-3x more onions than you think you need (they shrink dramatically). Use a wide heavy pan, medium-low heat, butter or oil. Add onions with a pinch of salt. Stir every 3-5 minutes — don't rush it. They go through stages: translucent, soft, golden, then deep amber. Add a splash of balsamic vinegar or Worcestershire at the end for extra depth. Perfect for French onion soup, burgers, pizza, pasta.",
+    "tips": ["Low and slow is the only way — cannot be rushed", "Add salt early to draw out moisture faster", "A splash of balsamic at the end adds great depth"]
+  },
+  {
+    "id": "subs_001",
+    "title": "Common Ingredient Substitutions",
+    "category": "substitutions",
+    "tags": ["substitutions", "alternatives", "replacements", "cooking hacks"],
+    "content": "Buttermilk: 1 cup milk + 1 tbsp lemon juice or vinegar (let sit 5 min). Eggs (baking): 1 flax egg (1 tbsp ground flax + 3 tbsp water), or 1/4 cup applesauce, or 1/4 cup mashed banana. Butter: equal amount coconut oil, or 3/4 amount olive oil. All-purpose flour: 1:1 gluten-free flour blend, or almond flour (reduces moisture needed). Brown sugar: white sugar + 1 tsp molasses per cup. Sour cream: Greek yogurt. Heavy cream: coconut cream (for cooking), or blend 1/3 cup butter with 3/4 cup milk. Breadcrumbs: crushed crackers, rolled oats, or almond flour.",
+    "tips": ["Always consider how the substitution affects texture and moisture", "Vegan substitutions may alter flavor slightly", "Test substitutions in smaller batches first"]
+  },
+  {
+    "id": "diet_001",
+    "title": "Vegan Cooking Guide",
+    "category": "dietary",
+    "tags": ["vegan", "plant-based", "dairy-free", "egg-free", "substitutions"],
+    "content": "Going vegan doesn't mean bland food. Protein sources: tofu, tempeh, seitan, legumes (lentils, chickpeas, black beans), edamame, nutritional yeast. Dairy replacements: oat milk (best for coffee), cashew cream (soups), coconut cream (curries), nutritional yeast (cheesy flavor). Egg replacements in cooking: tofu scramble, chickpea flour omelette. Egg replacements in baking: flax egg, chia egg, applesauce, mashed banana. Umami sources (replaces meat flavor): soy sauce, miso paste, mushrooms, sun-dried tomatoes, nutritional yeast, seaweed.",
+    "tips": ["Nutritional yeast adds cheesy umami flavor to vegan dishes", "Cashew cream is versatile for creamy sauces", "Mushrooms provide excellent meaty texture"]
+  },
+  {
+    "id": "diet_002",
+    "title": "Gluten-Free Cooking Guide",
+    "category": "dietary",
+    "tags": ["gluten-free", "celiac", "wheat-free", "substitutions"],
+    "content": "Gluten-free cooking: Natural gluten-free grains: rice, quinoa, corn, millet, buckwheat, oats (certified GF). Gluten-free flours: rice flour (neutral), almond flour (moist, dense), coconut flour (very absorbent, use 1/4 amount), tapioca flour (chewy, good for binding), potato starch. Best 1:1 flour substitutes: commercial GF flour blends (King Arthur, Bob's Red Mill 1:1). Xanthan gum replaces gluten's binding properties (1/4 tsp per cup flour). Soy sauce contains gluten — use tamari or coconut aminos instead. Check labels on oats (often cross-contaminated).",
+    "tips": ["Use a commercial 1:1 GF flour blend for easiest substitution", "Add xanthan gum for binding in baked goods", "Always check labels — gluten hides in many sauces and seasonings"]
+  },
+  {
+    "id": "nutri_001",
+    "title": "Nutrition Basics for Home Cooks",
+    "category": "nutrition",
+    "tags": ["nutrition", "healthy eating", "macronutrients", "balanced diet"],
+    "content": "Macronutrients: Protein (4 cal/g): essential for muscle repair — aim for 0.8g per kg body weight. Sources: meat, fish, eggs, dairy, legumes, tofu. Carbohydrates (4 cal/g): main energy source — choose complex carbs (whole grains, vegetables). Fat (9 cal/g): essential for brain function and vitamins — choose unsaturated fats (olive oil, avocado, nuts). Fiber: aim for 25-38g daily — from vegetables, fruits, legumes, whole grains. Micronutrients: iron (meat, spinach, lentils), calcium (dairy, leafy greens), vitamin D (fatty fish, fortified foods), B12 (animal products, fortified foods for vegans).",
+    "tips": ["Eat a rainbow of vegetables for broad micronutrient coverage", "Healthy fats are essential — don't fear fat, fear processed fat", "Fiber from whole foods keeps you full and supports gut health"]
+  },
+  {
+    "id": "nutri_002",
+    "title": "Cooking Methods and Nutrition Retention",
+    "category": "nutrition",
+    "tags": ["nutrition", "cooking methods", "vitamins", "healthy cooking"],
+    "content": "Different cooking methods affect nutrient retention: Steaming: best method — retains up to 90% of vitamins. Microwaving: surprisingly good — quick and uses minimal water. Boiling: loses water-soluble vitamins (B, C) into water — use the cooking water in sauces. Roasting/baking: some vitamin loss from heat but makes nutrients more bioavailable (e.g., lycopene in tomatoes). Frying: adds significant calories but fat-soluble vitamins (A, D, E, K) absorb better with fat. Raw: maximum vitamins but some foods are more nutritious cooked (tomatoes, carrots, spinach).",
+    "tips": ["Steam vegetables to retain the most nutrients", "Don't discard cooking water — it contains leached vitamins", "Some vegetables like tomatoes and carrots are actually more nutritious when cooked"]
+  }
+]
